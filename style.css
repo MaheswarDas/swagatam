@@ -1,0 +1,73 @@
+/* style.css */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 2rem;
+}
+
+.btn-group {
+    position: relative;
+    height: 60px;
+}
+
+button {
+    padding: 12px 35px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    font-weight: bold;
+}
+
+#yes-btn {
+    background-color: #4caf50;
+    color: white;
+    margin-right: 10px;
+}
+
+#yes-btn:hover {
+    transform: scale(1.1);
+    background-color: #45a049;
+}
+
+#no-btn {
+    background-color: #f44336;
+    color: white;
+    position: absolute; /* Crucial for moving it */
+}
+
+.hidden {
+    display: none;
+}
+
+#message {
+    margin-top: 20px;
+    color: #4caf50;
+    font-size: 1.5rem;
+    font-weight: bold;
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
